@@ -1,6 +1,6 @@
 # Bencho 组件索引
 
-来源：[bencho.dev](https://bencho.dev/)。快照：2026-11-23T03:03:00.791Z，共 181 项。分类来自公开目录；不是逐项人工测试声明。
+来源：[bencho.dev](https://bencho.dev/)。快照：2026-11-30T03:05:00.729Z，共 191 项。分类来自公开目录；不是逐项人工测试声明。
 
 | 组件 | 交互 | 原站 |
 | --- | --- | --- |
@@ -25,6 +25,7 @@
 | Card stack | Hover | [打开](https://bencho.dev/blocks/card-stack) |
 | Card swap | Drag | [打开](https://bencho.dev/blocks/card-swap) |
 | Carousel | Swipe | [打开](https://bencho.dev/blocks/carousel) |
+| Check key | Press | [打开](https://bencho.dev/blocks/check-key) |
 | Checklist | Press | [打开](https://bencho.dev/blocks/checklist) |
 | Code reveal | Hover | [打开](https://bencho.dev/blocks/code-reveal) |
 | Coin | Drag | [打开](https://bencho.dev/blocks/coin) |
@@ -37,7 +38,9 @@
 | Context meter | Hover | [打开](https://bencho.dev/blocks/context-meter) |
 | Copy field | Press | [打开](https://bencho.dev/blocks/copy-field) |
 | Country wheel | Drag | [打开](https://bencho.dev/blocks/country-wheel) |
+| Cover player | Press | [打开](https://bencho.dev/blocks/cover-player) |
 | Crumpled receipt | Drag | [打开](https://bencho.dev/blocks/crumple) |
+| Date range | Press | [打开](https://bencho.dev/blocks/date-range) |
 | Date reel | Swipe | [打开](https://bencho.dev/blocks/date-reel) |
 | Dice | Drag | [打开](https://bencho.dev/blocks/dice) |
 | Magnifying dock | Hover | [打开](https://bencho.dev/blocks/dock) |
@@ -45,9 +48,11 @@
 | Dot loader | Loading | [打开](https://bencho.dev/blocks/dot-loader) |
 | Dot swarm | Hover | [打开](https://bencho.dev/blocks/dot-swarm) |
 | Dragging ball | Drag | [打开](https://bencho.dev/blocks/drag-ball) |
+| Drip slider | Drag | [打开](https://bencho.dev/blocks/drip-slider) |
 | Dust delete | Press | [打开](https://bencho.dev/blocks/dust-delete) |
 | Dynamic island | Press | [打开](https://bencho.dev/blocks/dynamic-island) |
 | Edge light | Hover | [打开](https://bencho.dev/blocks/edge-light) |
+| Elastic slider | Drag | [打开](https://bencho.dev/blocks/elastic-slider) |
 | Emoji reactions | Hover | [打开](https://bencho.dev/blocks/emoji-reactions) |
 | Escape button | Hover | [打开](https://bencho.dev/blocks/escape) |
 | Arc ring | Hover | [打开](https://bencho.dev/blocks/expenses) |
@@ -93,6 +98,7 @@
 | Create menu | Press | [打开](https://bencho.dev/blocks/liq-create) |
 | Liquid toggle | Press | [打开](https://bencho.dev/blocks/liq-toggle) |
 | AI Assistant | Press | [打开](https://bencho.dev/blocks/listen) |
+| Live vote | Press | [打开](https://bencho.dev/blocks/live-vote) |
 | Load cards | Press | [打开](https://bencho.dev/blocks/load-cards) |
 | Loading state | Loading | [打开](https://bencho.dev/blocks/loading-state) |
 | Magnetic select | Select | [打开](https://bencho.dev/blocks/magnet-select) |
@@ -137,6 +143,7 @@
 | Resize frame | Drag | [打开](https://bencho.dev/blocks/resize-frame) |
 | Rolling counter | Drag | [打开](https://bencho.dev/blocks/rolling-counter) |
 | Selection list | Select | [打开](https://bencho.dev/blocks/roster) |
+| Route covered | Drag | [打开](https://bencho.dev/blocks/route-covered) |
 | Seat map | Press | [打开](https://bencho.dev/blocks/seat-map) |
 | Search | Press | [打开](https://bencho.dev/blocks/seek) |
 | Segment timer | Drag | [打开](https://bencho.dev/blocks/segment-timer) |
@@ -169,6 +176,7 @@
 | Text rise | Press | [打开](https://bencho.dev/blocks/text-rise) |
 | Thinking | Press | [打开](https://bencho.dev/blocks/thinking) |
 | Thinking loader | Loading | [打开](https://bencho.dev/blocks/thinking-loader) |
+| Thinking orb | Hover | [打开](https://bencho.dev/blocks/thinking-orb) |
 | Ticket | Drag | [打开](https://bencho.dev/blocks/ticket) |
 | Tilt card | Hover | [打开](https://bencho.dev/blocks/tilt) |
 | Time scrubber | Slide | [打开](https://bencho.dev/blocks/time-scrubber) |
@@ -179,8 +187,10 @@
 | Trace loader | Loading | [打开](https://bencho.dev/blocks/trace-loader) |
 | Tree view | Press | [打开](https://bencho.dev/blocks/tree-view) |
 | Upload dropzone | Drag | [打开](https://bencho.dev/blocks/upload-dropzone) |
+| Vinyl player | Press | [打开](https://bencho.dev/blocks/vinyl-player) |
 | Voice chat | Press | [打开](https://bencho.dev/blocks/voice-chat) |
 | Voice note | Press | [打开](https://bencho.dev/blocks/voice-note) |
+| VPN | Press | [打开](https://bencho.dev/blocks/vpn) |
 | Wake slider | Drag | [打开](https://bencho.dev/blocks/wake-slider) |
 | Wave loader | Loading | [打开](https://bencho.dev/blocks/wave-loader) |
 | Audio trim | Drag | [打开](https://bencho.dev/blocks/wave-trim) |
